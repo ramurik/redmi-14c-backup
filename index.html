@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Redmi 14C Backup</title>
+<style>*{box-sizing:border-box}body{margin:auto;max-width:810px;padding:0 6%;background:#f6f8f6;color:#152e34;font:17px/1.62 system-ui,sans-serif}header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0}header{border-bottom:1px solid #cad9d5}header a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:730;color:#152e34}svg{width:40px;height:40px}small,footer{font-size:14px;color:#476368}main{margin:clamp(32px,7vw,72px) auto}h1,h2{line-height:1.14;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(27px,5vw,48px);overflow-wrap:anywhere;margin:0 0 22px}h2{font-size:23px;margin:34px 0 10px}p{margin:0 0 16px}main>p:first-of-type{font-size:clamp(18px,2.6vw,22px);color:#35565b}a{color:#006956;text-underline-offset:4px}a:hover{color:#003f34}footer{border-top:1px solid #cad9d5;padding-bottom:42px}li{margin-bottom:12px;padding-left:6px}li::marker{color:#08735e;font-weight:700}ol{padding-left:22px}code{background:#e3eeea;padding:2px 5px}@media(min-width:900px){body{padding:0 48px}}</style></head><body>
+<header><a href="./"><svg aria-hidden="true" viewBox="0 0 40 40"><rect fill="#006956" width="40" height="40" rx="12"/><path stroke="white" fill="none" stroke-width="2.4" stroke-linejoin="round" d="M9 11h22v6H9zm2 6v13h18V17m-13 6 3 3 6-6"/></svg>Redmi 14C Backup</a><small>Личный проект</small></header>
+<main><h1>Redmi 14C Backup</h1>
+<p>Приложение сохраняет настройки личного сервера Termux в зашифрованном архиве на Google Диске владельца.</p>
+<h2>Что можно восстановить</h2>
+<p>Архив содержит настройки служб, список установленных пакетов, открытые ключи и журналы мониторинга. Для восстановления понадобится закрытый ключ владельца. Полный образ Android, фотографии и переписка в копию не входят.</p>
+<h2>Как проходит копирование</h2>
+<ol><li>Раз в сутки устройство собирает архив и шифрует его до отправки.</li><li>Приложение проверяет адрес выбранного аккаунта и отправляет архив в собственную папку на Google Диске.</li><li>Затем оно читает файл с Диска и сравнивает его контрольную сумму SHA‑256 с локальной копией.</li></ol>
+<h2>Зачем нужен доступ к Google Диску</h2>
+<p>Разрешение <code>drive.file</code> позволяет создавать, читать, изменять и удалять файлы, созданные приложением или явно открытые для него. Приложение использует этот доступ для хранения и проверки семи последних копий.</p>
+<p>Подключение запускает владелец на своём устройстве. Этот сайт служит справкой и не принимает файлы или данные для входа.</p></main>
+<footer><a href="privacy.html">Политика конфиденциальности</a><a href="https://github.com/ramurik/redmi-14c-backup/issues">Связаться с разработчиком</a></footer>
+</body></html>
